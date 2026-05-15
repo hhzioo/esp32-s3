@@ -1,0 +1,134 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Directory metadata
+.directory
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Log files
+*.log
+
+# Build artifacts and directories
+**/build/
+build/
+*.o
+*.a
+*.out
+*.exe # For any host-side utilities compiled on Windows
+
+# ESP-IDF specific build outputs
+*.bin
+*.elf
+*.map
+flasher_args.json # Generated in build directory
+sdkconfig.old
+sdkconfig
+
+# ESP-IDF dependencies
+# For older versions or manual component management
+/components/.idf/
+**/components/.idf/
+# For modern ESP-IDF component manager
+managed_components/
+# If ESP-IDF tools are installed/referenced locally to the project
+.espressif/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+
+# Python environment files
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.egg-info/
+dist/
+
+# Virtual environment folders
+venv/
+.venv/
+env/
+
+# Language Servers
+.clangd/
+.ccls-cache/
+compile_commands.json
+
+# Windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# User-specific configuration files
+*.user
+*.workspace # General workspace files, can be from various tools
+*.suo       # Visual Studio Solution User Options
+*.sln.docstates # Visual Studio
+
+# ============================================
+# ESP-IDF 项目 .gitignore 配置文件
+# ============================================
+
+# --- 编译输出目录 ---
+build/
+managed_components/
+
+# --- 编译生成的文件 ---
+*.bin
+*.elf
+*.map
+*.ld
+flasher_args.json
+project_description.json
+
+# --- SDK 配置备份 ---
+sdkconfig.old
+sdkconfig.old.*
+
+# --- IDE 配置（保留必要的，忽略用户特定的）---
+.vscode/settings.json
+.clangd/
+.ccls-cache/
+*.code-workspace
+
+# --- Python 环境 ---
+venv/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# --- 日志和临时文件 ---
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# --- 系统文件 ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- 文档构建 ---
+docs/_build/
+doxygen/
+
+# --- 其他工具生成 ---
+*.orig
+*.rej
+patches/
